@@ -1,12 +1,12 @@
 from types import SimpleNamespace
-from carimer import Client
+from carimer import Client, SearchQuery
 
 
 def search(keyword, args=None, sites=None, maximum_page=1):
     results = []
 
     with Client() as client:
-        page = client.search(keyword)
+        page = client.search(SearchQuery(keyword))
 
         for item in page.items:
             results.append(
