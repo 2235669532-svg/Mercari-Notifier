@@ -167,7 +167,7 @@ def load_json():
         args['telegram_token'] = data['telegram_token'] or None
         args['telegram_chat_id'] = data['telegram_chat_id'] or None
         args['proxies'] = data['proxies'] or None
-        args['exclude'] = data['exclude'] or None
+        args['exclude'] = data.get('exclude') or []
         args['image_display'] = data.get('image_display', True)
         args['mercari_settings'] = data['mercari_settings']
     return args
