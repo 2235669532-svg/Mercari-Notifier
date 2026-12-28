@@ -27,7 +27,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 carimer
+        run: pip install requests beautifulsoup4 git+https://github.com/SteveShin323/carimer-api.git
 
       - name: Run monitor
         env:
